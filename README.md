@@ -1,10 +1,8 @@
 # Hi, I’m Bella 👋
 
-**AI/ML systems engineer building reliable, steerable AI agents from first principles to production.**
+**AI researcher/engineer building reliable, steerable AI systems/agents from scratch.**
 
-I’m an M.S. Computer Science candidate at the University of Chicago, graduating in December 2026. My work spans LLM agents, multi-agent systems, AI evaluation, human–AI interaction, machine learning infrastructure, distributed systems, and data-intensive applications.
-
-I’m especially interested in research engineering, AI engineering, ML systems, post-training, agent evaluation, and human-steerable AI.
+I’m an M.S. Computer Science candidate at the University of Chicago. My work spans LLM agents, multi-agent systems, AI evaluation, human–AI interaction, machine learning infrastructure, post-training, distributed systems, and data-intensive applications.
 
 ## What I’m Building
 
@@ -23,16 +21,7 @@ Current focus:
 * Agent evaluation and trajectory logging
 * Multi-agent communication and coordination
 
-### [Academic Paper Pipeline](https://github.com/belsguidetotech/academic_paper_pipeline)
-
-An evidence-grounded research workflow for:
-
-* Paper retrieval and literature review
-* Research-question development
-* Hypothesis generation
-* Evidence extraction
-* Experiment planning
-* Verification and critique
+## Contribution to Open-source Projects
 
 ### NeuriCo Steering Studio — In Progress
 
@@ -63,34 +52,10 @@ Research themes include:
 
 ## Technical Focus
 
-**Languages:** Python, SQL, C++, JavaScript
-**AI/ML:** PyTorch, transformers, deep learning, machine learning, reinforcement learning
-**Agent systems:** tool use, planning, memory, evaluation, multi-agent coordination, human-in-the-loop systems
-**Systems:** APIs, distributed systems, data pipelines, model serving, inference, observability
+**Languages:** Python, C++, Java, JavaScript, Go, Rust, Scala, R, SQL
+**AI/ML:** PyTorch, LLMs, agentic AI, generative AI, deep learning, machine learning, reinforcement learning, NLP, CV, LangChain
+**Systems:** APIs, distributed systems, data pipelines, model serving, inference, observability, CUDA, vLLM
 **Engineering:** Git, Linux, Docker, testing, experiment tracking, system design
-
-## Current Roadmap
-
-1. Build tool-using agents without frameworks
-2. Add real external APIs and typed tool interfaces
-3. Implement explicit state, memory, checkpoints, and recovery
-4. Expose agents as API services
-5. Build researcher–critic and verifier systems
-6. Evaluate task success, latency, cost, and trajectory quality
-7. Compare raw agent runtimes with framework abstractions
-8. Connect agent execution to trajectory visualization and human steering
-
-## What I Care About
-
-I’m interested in building AI systems that are not only capable, but also:
-
-* Reliable
-* Observable
-* Evaluated
-* Recoverable
-* Evidence-grounded
-* Human-steerable
-* Efficient enough to deploy
 
 ## Open to Collaboration
 
