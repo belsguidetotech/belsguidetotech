@@ -1,17 +1,8 @@
 # Hi, I’m Bella 👋
 
-**AI researcher/engineer building reliable, steerable AI systems/agents from scratch.**
+**AI researcher and engineer**
 
-I’m an M.S. Computer Science candidate at the University of Chicago. My work spans LLM agents, multi-agent systems, AI evaluation, human–AI interaction, machine learning infrastructure, post-training, distributed systems, and data-intensive applications.
+I’m an M.S. Computer Science candidate at the University of Chicago. My work spans AI systems, HPC, AI evaluation and safety, and physical AI.
 
-## What I’m Building
-
-## Contribution to Open-source Projects
-
-## Research and Engineering Interests
-
-## Technical Focus
-
-## Open to Collaboration
 
 
